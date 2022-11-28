@@ -15,6 +15,11 @@ Achteraf gezien had ik wel iets meer vragen mogen beantwoorden.
 
 <img src="https://user-images.githubusercontent.com/112860052/204259418-13e6fa04-6703-420a-9934-9e09b7cf585f.png" width="40%">
 
+***
+
 ## Ontwerpen
 
-Voor het structureren ben ik de sticky-notes gaan verdelen op een a3 papier. Ik heb het a3 vel verdeeld met het begin van September tot December. Dit is een tijdlijn die ik heb gemaakt.
+Voor het structureren ben ik de post-It's gaan plakken op een A3 papier, ik heb het A3 papier verdeeld met aan de ene kant het begin van de opleiding en aan de andere kant de toekomst. Dit zorgt voor een soort tijdlijn.
+
+<img src="https://user-images.githubusercontent.com/112860052/204259418-13e6fa04-6703-420a-9934-9e09b7cf585f.png" width="40%">
+
